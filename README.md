@@ -20,7 +20,7 @@ I stepped into a leadership role to establish direction, coordinate responsibili
 - Integrated the Google Gemini API for AI-assisted itinerary personalization.
 - Implemented collaborative trip planning, preference collection, destination recommendations, and voting workflows.
 - Managed application deployment, testing, and iterative improvements.
-- Prepared and delivered the product demonstration.
+- Presented and demonstrated the working application to an audience of 300+ students and faculty, communicating its technical functionality and business value.
 
 ### Project Leadership
 
