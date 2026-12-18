@@ -1,6 +1,6 @@
 # Out the GC
 
-An AI-assisted collaborative travel planner that helps friend groups turn conversations into actionable trips based on everyone's availability, budget, and interests.
+An AI-assisted collaborative travel planner designed to help friend groups turn conversations into actionable trips based on everyone's availability, budget, and interests.
 
 **Oregon State University | ENGR 110 | Fall 2026**
 
@@ -8,15 +8,35 @@ An AI-assisted collaborative travel planner that helps friend groups turn conver
 
 ![Out the GC Dashboard](home.jpg)
 
-## My Contributions
+## Leadership & My Contributions
 
-As team lead and primary prototype developer, I:
+**Team Lead / Project CEO & Primary Developer — 11-Person Engineering Team**
 
-- Led the development of the working web application.
-- Implemented collaborative trip planning, preference collection, and voting workflows.
+I stepped into a leadership role to establish direction, coordinate responsibilities, and drive the project from its initial concept to a functional application and final presentation.
+
+### Technical Contributions
+
+- Developed the original application concept and independently designed and built the complete working web prototype.
 - Integrated the Google Gemini API for AI-assisted itinerary personalization.
-- Coordinated project development, testing, and demonstration preparation.
-- Helped present the final product and proposed business model.
+- Implemented collaborative trip planning, preference collection, destination recommendations, and voting workflows.
+- Managed application deployment, testing, and iterative improvements.
+- Prepared and delivered the product demonstration.
+
+### Project Leadership
+
+- Led and coordinated an 11-person engineering team.
+- Delegated responsibilities across research, business planning, presentation development, and project documentation.
+- Managed team communication, deadlines, progress tracking, and deliverable submissions.
+- Took initiative to address coordination challenges and maintain project momentum.
+- Oversaw the preparation and coordination of the final presentation.
+
+This experience strengthened my ability to lead large teams, communicate across different skill sets, manage competing responsibilities, and transform an initial concept into a functional product.
+
+## The Problem
+
+Planning trips with friends often involves scattered conversations, conflicting schedules, different budgets, and a lack of organization.
+
+Out the GC centralizes the decision-making process, helping groups compare options and agree on a trip that accommodates everyone's needs.
 
 ## Key Features
 
@@ -24,7 +44,8 @@ As team lead and primary prototype developer, I:
 - Individual traveler preferences and budget constraints
 - Destination recommendations with tradeoff explanations
 - Collaborative voting and group trip selection
-- Day-by-day itineraries and estimated cost breakdowns
+- Detailed day-by-day itineraries
+- Estimated travel and accommodation costs
 - Gemini-powered itinerary personalization
 - Calendar export and printable itineraries
 
@@ -40,7 +61,7 @@ As team lead and primary prototype developer, I:
 
 ### Collaborative Group Planning
 
-Collect and organize individual preferences to identify common availability, interests, and budget requirements.
+Collect and organize individual traveler preferences to identify common availability, interests, and budget requirements.
 
 ![Group Planning](group.jpg)
 
@@ -56,18 +77,19 @@ Explore daily activities, estimated travel costs, accommodation options, and tri
 
 ![Trip Itinerary](itinerary.jpg)
 
-## Technologies and Concepts
+## Technologies & Concepts
 
 - Google Gemini API
 - Large language model integration
 - AI-assisted development using ChatGPT
 - Web application development
 - Authentication and shared trip management
-- Constraint-based recommendations
-- Input validation and collaborative voting
+- Constraint-based recommendation systems
+- Input validation
+- Collaborative voting
 - Responsive interface design
 
-## Testing and Validation
+## Testing & Validation
 
 The prototype was tested using fictional traveler data.
 
@@ -75,10 +97,9 @@ The prototype was tested using fictional traveler data.
 - Recorded votes for selected destinations.
 - Validated required user inputs.
 - Tested mobile usability and identified formatting improvements.
+- Confirmed Gemini API connectivity separately.
 
-The public demo includes a sample five-person trip with preset itinerary revisions. Gemini connectivity was tested separately.
-
-Travel costs shown are planning estimates, not verified booking prices.
+The public demo includes a sample five-person trip with preset itinerary revisions. Travel costs are planning estimates, not verified booking prices.
 
 ## Future Improvements
 
@@ -86,14 +107,15 @@ Travel costs shown are planning estimates, not verified booking prices.
 - Enhanced mobile experience
 - Voting deadlines and reminders
 - Expanded multi-user testing
-- Saved preferences and personalized event alerts
+- Saved group preferences
+- Personalized event alerts
 - Real-time travel pricing integrations
 
 ## Project Status
 
-Working academic prototype developed as a team project at Oregon State University.
+Working academic prototype developed as part of an 11-person engineering team at Oregon State University.
 
-This repository showcases the application, its functionality, and my individual contributions.
+This repository showcases the application, its functionality, and my individual contributions as team lead and primary developer.
 
 ---
 
